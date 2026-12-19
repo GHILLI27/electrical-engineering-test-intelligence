@@ -1,0 +1,11 @@
+case_id,function,arg1,arg2,arg3,reason
+IV001,energy,-100,5,,negative power
+IV002,energy,100,-5,,negative hours
+IV003,cost,-1,8,,negative energy
+IV004,cost,5,-8,,negative tariff
+IV005,three_phase,0,10,0.8,zero voltage
+IV006,three_phase,-400,10,0.8,negative voltage
+IV007,three_phase,400,-10,0.8,negative current
+IV008,three_phase,400,10,0,power factor zero
+IV009,three_phase,400,10,1.2,power factor above 1
+IV010,three_phase,400,10,-0.5,negative power factor
