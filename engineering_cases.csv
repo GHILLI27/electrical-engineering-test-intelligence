@@ -1,0 +1,8 @@
+case_id,power_w,hours,tariff_per_kwh,expected_energy_kwh,expected_cost
+EE001,1000,5,8,5,40
+EE002,750,4,7.5,3,22.5
+EE003,1500,2,6.2,3,18.6
+EE004,500,2.5,8,1.25,10
+EE005,2000,3,7,6,42
+EE006,100,10,5,1,5
+EE007,2500,4,9,10,90

@@ -1,0 +1,5 @@
+case_id,voltage_v,current_a,power_factor,expected_power_kw
+TP001,400,10,0.8,5.542563
+TP002,415,16,0.85,9.775695
+TP003,230,5,0.9,1.792673
+TP004,380,20,0.75,9.872690
