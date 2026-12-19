@@ -32,3 +32,7 @@ Three-Phase Active Power:
 ```bash
 pip install pytest
 pytest -v
+
+## Demo Screenshot
+
+![Electrical Verification Engine Demo](demo.png)
